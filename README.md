@@ -6,9 +6,12 @@ Pak Angels Generative & Agentic AI Training (Cohort 12) - Midterm Hackathon.
 
 | | |
 |---|---|
-| **Live app (GitHub Pages)** | [paste your GitHub Pages link here] |
-| **App link (backup)** | [paste your claude.ai artifact link here] |
-| **Streamlit version (with AI coach)** | [optional: paste Streamlit link] |
+| **Live app (GitHub Pages)** | https://hassan6609.github.io/personal-expense-management-system/ |
+| **GitHub repository (Code link)** | https://github.com/Hassan6609/personal-expense-management-system |
+| **PRD Document** | _Pending public Google Docs link (Banadi Ali)_ |
+| **Presentation Slides** | _Pending public slides link (Usman)_ |
+| **Presentation Video** | _Pending public video link (Usman Zahoor)_ |
+| **Streamlit version (optional AI coach)** | _Optional / not yet deployed_ |
 | **Demo account** | `demo@example.com` / `Demo@1234` |
 | **Team leader** | Hassan Arshid |
 
@@ -16,10 +19,10 @@ Pak Angels Generative & Agentic AI Training (Cohort 12) - Midterm Hackathon.
 
 | Name | Role | Contribution |
 |---|---|---|
-| Hassan Arshid (Team Leader) | Project owner | Idea, database design, Windows app, coordination |
-| [Member 2] | [Role] | [Contribution] |
-| [Member 3] | [Role] | [Contribution] |
-| [Member 4] | [Role] | [Contribution] |
+| **Hassan Arshid** (Team Leader) | Deployment, GitHub & Final Submission Lead | Project idea, database design, Windows desktop app, web conversion & GitHub Pages deployment, public GitHub repository, and final submission |
+| **Banadi Ali** (Member 2) | PRD Document Lead | Product Requirements Document (Finance, Requirements, Tools & Technologies, and Scope) on Google Docs |
+| **Usman** (Member 3) | Presentation Slides Lead | Project presentation slides (Problem Statement, Solution, Tech Stack, High-Level Architecture Diagram, and Team details) |
+| **Usman Zahoor** (Member 4) | Presentation Video & QA Lead | 4–5 minute presentation & live demo video and incognito link/quality verification |
 
 ## Three versions of the same project
 
