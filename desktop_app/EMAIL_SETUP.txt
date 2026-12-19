@@ -1,0 +1,16 @@
+FORGOT PASSWORD - E-MAIL SETUP (only needed once)
+
+"Forgot password?" sends a 6-digit code by e-mail. It works only after the
+Gmail settings in appsettings.json are filled in.
+
+1. Turn on 2-Step Verification for the sending Gmail account.
+2. Open https://myaccount.google.com/apppasswords and create an App Password.
+3. In appsettings.json set:
+       "SmtpUser": "your_account@gmail.com",
+       "SmtpPassword": "the 16-letter App Password"
+4. Run the project again. The code is valid for 10 minutes.
+
+For testing without e-mail, set "DemoMode": true. The code is then shown on
+the screen.
+
+Never share or upload your real App Password.
