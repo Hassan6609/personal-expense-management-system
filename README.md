@@ -9,7 +9,7 @@ Pak Angels Generative & Agentic AI Training (Cohort 12) - Midterm Hackathon.
 | **Live app (GitHub Pages)** | https://hassan6609.github.io/personal-expense-management-system/ |
 | **GitHub repository (Code link)** | https://github.com/Hassan6609/personal-expense-management-system |
 | **PRD Document** | [View PRD (Google Docs)](https://docs.google.com/document/d/1mP4ky7ueO1yi8u_58cOSPUYNwb8BbwMX/edit?usp=drivesdk&ouid=114648017627852286492&rtpof=true&sd=true) |
-| **Presentation Slides** | _Pending public slides link (Usman)_ |
+| **Presentation Slides** | https://docs.google.com/presentation/d/1aCSjFX0mwrfdMglVnpdhqCNVokAU_CMB8cxNu_W-UqI/edit?usp=drivesdk |
 | **Presentation Video** | _Pending public video link (Usman Zahoor)_ |
 | **Streamlit version (optional AI coach)** | _Optional / not yet deployed_ |
 | **Demo account** | `demo@example.com` / `Demo@1234` |
@@ -18,7 +18,6 @@ Pak Angels Generative & Agentic AI Training (Cohort 12) - Midterm Hackathon.
 ## Team
 
 | Name | Role | Contribution |
-|---|---|---|
 | **Hassan Arshid** (Team Leader) | Deployment, GitHub & Final Submission Lead | Project idea, database design, Windows desktop app, web conversion & GitHub Pages deployment, public GitHub repository, and final submission |
 | **Banadi Ali** (Member 2) | PRD Document Lead | Product Requirements Document (Finance, Requirements, Tools & Technologies, and Scope) on Google Docs |
 | **Usman** (Member 3) | Presentation Slides Lead | Project presentation slides (Problem Statement, Solution, Tech Stack, High-Level Architecture Diagram, and Team details) |
