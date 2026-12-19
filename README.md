@@ -8,7 +8,7 @@ Pak Angels Generative & Agentic AI Training (Cohort 12) - Midterm Hackathon.
 |---|---|
 | **Live app (GitHub Pages)** | https://hassan6609.github.io/personal-expense-management-system/ |
 | **GitHub repository (Code link)** | https://github.com/Hassan6609/personal-expense-management-system |
-| **PRD Document** | _Pending public Google Docs link (Banadi Ali)_ |
+| **PRD Document** | [View PRD (Google Docs)](https://docs.google.com/document/d/1mP4ky7ueO1yi8u_58cOSPUYNwb8BbwMX/edit?usp=drivesdk&ouid=114648017627852286492&rtpof=true&sd=true) |
 | **Presentation Slides** | _Pending public slides link (Usman)_ |
 | **Presentation Video** | _Pending public video link (Usman Zahoor)_ |
 | **Streamlit version (optional AI coach)** | _Optional / not yet deployed_ |
